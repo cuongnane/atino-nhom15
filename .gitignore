@@ -1,0 +1,13 @@
+node_modules/
+data/
+.env
+*.log
+
+.env.*
+*.local.md
+public/app.js
+public/*.jpeg
+public/*.webp
+public/*.png
+!public/look.png
+!public/items.png
