@@ -1,0 +1,21 @@
+{
+  "name": "atino-15",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "bcryptjs": "3.0.3",
+    "esbuild": "0.28.2",
+    "express": "5.3.0",
+    "nodemailer": "^10.6.10",
+    "prettier": "^3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "3.4.19",
+    "vnpay": "^2.5.2"
+  }
+}
